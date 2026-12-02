@@ -19,8 +19,12 @@ To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and a
 2. Sign in using your AWS account.
 3. In the AWS search bar, type `CloudTrail`.
 4. Select **AWS CloudTrail**.
+   
+<img width="1534" height="776" alt="image" src="https://github.com/user-attachments/assets/051ec582-e6b3-40ba-b93f-e64513add58b" />
 
-![Screenshot 1: AWS CloudTrail Dashboard](PASTE_SCREENSHOT_1_LINK_HERE)
+
+<img width="1535" height="776" alt="image" src="https://github.com/user-attachments/assets/13611133-044c-4df4-b06e-f973fdf7d338" />
+
 
 ### Step 2: Open Event History
 1. In the CloudTrail navigation menu, select **Event history**.
@@ -34,8 +38,9 @@ The Event History page displays information such as:
 * Event source
 * Resource type
 * Resource name
+  
+<img width="1535" height="780" alt="image" src="https://github.com/user-attachments/assets/8fd15ada-f2b2-496a-93f5-63c5a419f60b" />
 
-![Screenshot 2: CloudTrail Event History](PASTE_SCREENSHOT_2_LINK_HERE)
 
 ---
 
@@ -72,7 +77,9 @@ The `CreateBucket` event indicates that an Amazon S3 bucket creation operation o
 | **Read-only** | Indicates whether the event was only a read operation or involved a change |
 | **Error Code** | Indicates whether an error occurred |
 
-![Screenshot 3: CreateBucket Event Details](PASTE_SCREENSHOT_3_LINK_HERE)
+
+<img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/a749c5bc-b176-453c-ae8a-c319ffe3d617" />
+
 
 ---
 
@@ -96,7 +103,8 @@ The `CreateBucket` event indicates that an Amazon S3 bucket creation operation o
 | **Error Code** | - |
 | **Activity** | Automated default VPC creation |
 
-![Screenshot 4: Second CloudTrail Event Details](PASTE_SCREENSHOT_4_LINK_HERE)
+<img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/ebab4e61-9dd6-4546-8c03-8203418f91e0" />
+
 
 ---
 
@@ -142,17 +150,34 @@ The `CreateBucket` event indicates that an Amazon S3 bucket creation operation o
 | December 01, 2026, 21:50:17 (UTC+05:30) | root | CreateBucket | Amazon S3 | ap-south-1 | false | Success | S3 bucket creation |
 | October 31, 2026, 10:19:48 (UTC+05:30) | - | AutomatedDefaultVpcCreation | Amazon EC2 | ap-south-1 | false | Success | Automated VPC creation |
 
-![Screenshot 5: Final Audit/Observation Table](PASTE_SCREENSHOT_5_LINK_HERE)
+
 
 ---
 
 ## PART F — SCREENSHOTS TO SUBMIT
 
-1. AWS CloudTrail Dashboard
-2. CloudTrail Event History
-3. CreateBucket Event Details
-4. Second CloudTrail Event Details
-5. Final Audit/Observation Table
+AWS CloudTrail Dashboard:
+<img width="1535" height="776" alt="image" src="https://github.com/user-attachments/assets/13611133-044c-4df4-b06e-f973fdf7d338" />
+
+   
+CloudTrail Event History:
+<img width="1535" height="780" alt="image" src="https://github.com/user-attachments/assets/8fd15ada-f2b2-496a-93f5-63c5a419f60b" />
+
+   
+CreateBucket Event Details:
+<img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/a749c5bc-b176-453c-ae8a-c319ffe3d617" />
+
+
+    
+ Second CloudTrail Event Details:
+ <img width="1535" height="777" alt="image" src="https://github.com/user-attachments/assets/ebab4e61-9dd6-4546-8c03-8203418f91e0" />
+
+ 
+Final Audit/Observation Table:
+| Event Time | User | Event Name | Service | Region | Read-only | Result | Activity |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| December 01, 2026, 21:50:17 (UTC+05:30) | root | CreateBucket | Amazon S3 | ap-south-1 | false | Success | S3 bucket creation |
+| October 31, 2026, 10:19:48 (UTC+05:30) | - | AutomatedDefaultVpcCreation | Amazon EC2 | ap-south-1 | false | Success | Automated VPC creation |
 
 ---
 
